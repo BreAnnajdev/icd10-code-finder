@@ -1,0 +1,82 @@
+[
+  {
+    "code": "E11.9",
+    "description": "Type 2 diabetes mellitus without complications"
+  },
+  {
+    "code": "E11.65",
+    "description": "Type 2 diabetes mellitus with hyperglycemia"
+  },
+  {
+    "code": "E11.22",
+    "description": "Type 2 diabetes mellitus with diabetic chronic kidney disease"
+  },
+  {
+    "code": "I10",
+    "description": "Essential (primary) hypertension"
+  },
+  {
+    "code": "I25.10",
+    "description": "Atherosclerotic heart disease of native coronary artery without angina pectoris"
+  },
+  {
+    "code": "J44.9",
+    "description": "Chronic obstructive pulmonary disease, unspecified"
+  },
+  {
+    "code": "J44.0",
+    "description": "Chronic obstructive pulmonary disease with acute lower respiratory infection"
+  },
+  {
+    "code": "M79.3",
+    "description": "Panniculitis, unspecified"
+  },
+  {
+    "code": "M25.561",
+    "description": "Pain in right knee"
+  },
+  {
+    "code": "M25.562",
+    "description": "Pain in left knee"
+  },
+  {
+    "code": "Z23",
+    "description": "Encounter for immunization"
+  },
+  {
+    "code": "R50.9",
+    "description": "Fever, unspecified"
+  },
+  {
+    "code": "R51.9",
+    "description": "Headache, unspecified"
+  },
+  {
+    "code": "K21.9",
+    "description": "Gastro-esophageal reflux disease without esophagitis"
+  },
+  {
+    "code": "F41.9",
+    "description": "Anxiety disorder, unspecified"
+  },
+  {
+    "code": "F41.1",
+    "description": "Generalized anxiety disorder"
+  },
+  {
+    "code": "E78.5",
+    "description": "Hyperlipidemia, unspecified"
+  },
+  {
+    "code": "N18.9",
+    "description": "Chronic kidney disease, unspecified"
+  },
+  {
+    "code": "G89.29",
+    "description": "Other chronic pain"
+  },
+  {
+    "code": "M54.5",
+    "description": "Low back pain"
+  }
+]
